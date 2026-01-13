@@ -1,0 +1,25 @@
+<div class="max-w-3xl mx-auto">
+  <div class="bg-white rounded-xl shadow-sm p-8">
+    <h1 class="text-3xl font-bold text-gray-900 mb-6">
+      <%= @book.title %>
+    </h1>
+
+    <div class="space-y-4 text-lg">
+      <p>
+        <span class="font-semibold text-gray-700">Author:</span>
+        <span class="text-gray-800"><%= @book.author %></span>
+      </p>
+
+      <p>
+        <span class="font-semibold text-gray-700">ISBN:</span>
+        <span class="text-gray-800"><%= @book.isbn %></span>
+      </p>
+    </div>
+
+    <div class="mt-8">
+      <%= link_to "← Back to Books",
+          books_path,
+          class: "text-indigo-600 font-medium hover:text-indigo-800 transition" %>
+    </div>
+  </div>
+</div>
